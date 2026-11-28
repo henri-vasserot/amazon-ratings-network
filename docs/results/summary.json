@@ -1,0 +1,48 @@
+{
+  "input": "rec-amazon-ratings.edges",
+  "seed": 42,
+  "clean_rows": 5778533,
+  "sample_rows": 200000,
+  "sample_users": 148903,
+  "sample_items": 136245,
+  "sample_pair_density": 9.855826359247941e-06,
+  "full_users": 2146057,
+  "full_single_rating_fraction": 0.6959726605584101,
+  "power_law_alpha_approx_xmin_1": 1.927820907570456,
+  "user_profiles": {
+    "users": 3096,
+    "silhouette": 0.4085212548282402
+  },
+  "projection": {
+    "nodes": 148903,
+    "edges": 266457,
+    "density": 2.4035499434918423e-05,
+    "components": 88387,
+    "largest_nodes": 35490,
+    "largest_edges": 213451,
+    "largest_density": 0.00033894437274032687,
+    "pagerank_degree_correlation": 0.6150218133388227,
+    "louvain_communities": 127
+  },
+  "item_similarity": {
+    "pairs": 4950,
+    "positive_pairs": 0,
+    "positive_pair_mae": null
+  },
+  "baskets": {
+    "itemsets": 0,
+    "rules": 0,
+    "min_support": 0.002,
+    "min_confidence": 0.3
+  },
+  "recommendation": {
+    "train_pairs": 159958,
+    "test_pairs": 39990,
+    "test_item_coverage": 0.41922980745186295,
+    "nmf_training_zero_filled_rmse": 0.1643081042573403,
+    "nmf_shape": [
+      1012,
+      1088
+    ]
+  }
+}

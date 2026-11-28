@@ -1,0 +1,7 @@
+subset,model,n,rmse
+all,global_mean,39990,1.2688426173241087
+all,item_mean,39990,1.32717071595439
+seen_item,global_mean,16765,1.3224744598458011
+seen_item,item_mean,16765,1.4526273063669333
+unseen_item,global_mean,23225,1.2286743910225577
+unseen_item,item_mean,23225,1.2286743910225577
